@@ -1,0 +1,12 @@
+kagglehub
+pandas
+seaborn
+matplotlib
+transformers
+langchain_community
+langchain_text_splitters
+langchain_chroma
+sklearn
+tqdm
+transformers
+gradio
